@@ -1,0 +1,71 @@
+p {
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 50px;
+    color: brown;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(5, 150px);
+  grid-template-rows: repeat(3, 150px);
+  gap: 5px;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+/*this modifies all the boxes*/
+.cell {
+  width: 150px;
+  height: 150px;
+  background-size: cover;
+  background-position: center;
+  border: 2px solid black;
+  font-size: 20px;
+  text-align: center;
+}
+
+#lawful-good{
+    background-image: url(OIP\ \(1\).webp);
+}
+#neutral-good{
+    background-image: url(whiplash.jpg);
+}
+#chaotic-good{
+    background-image: url(OIP\ \(2\).webp);
+}
+#lawful-neutral{
+    background-image: url(OscarPetersonPortrait.jpg);
+}
+#true-neutral{
+    background-image: url(moondance.jpg);
+}
+#chaotic-neutral{
+    background-image: url(Screenshot\ 2026-05-06\ 113012.png);
+}
+#lawful-evil{
+    background-image: url(flow.webp);
+}
+#neutral-evil{
+    background-image: url(not\ quite\ my\ tempo.gif);
+}
+#chaotic-evil{
+    background-image: url(not\ quite\ my\ tempo.gif);
+}
+#gradient-box{
+    background-image: url(not\ quite\ my\ tempo.gif);
+}
+#Musicsheet{
+    background: url(not\ quite\ my\ tempo.gif);
+}
+#Musicsheet2{
+    background: url(not\ quite\ my\ tempo.gif);
+}
+#Musicsheet3{
+    background: url(not\ quite\ my\ tempo.gif);
+}
+#Musicsheet4{
+    background: url(not\ quite\ my\ tempo.gif);
+}
+#Musicsheet5{
+    background: url(not\ quite\ my\ tempo.gif);
+}

@@ -1,0 +1,21 @@
+p {
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 50px;
+    color: brown;
+}
+img {
+    height: 1000px;
+    width: 1000px;
+    border: 3px solid rgb(149, 37, 9);
+    display: center;
+    background-size: 1000px 1000px;
+    padding: 0;
+    margin: 10px;
+    font-family: cursive;
+    font-size: 20px;
+    color: rgb(17, 188, 240);
+    z-index: 1;
+    background: url(images\ \(2\).jpg);
+    background-repeat: no-repeat;
+    background-size: contain
+}
